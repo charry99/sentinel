@@ -77,9 +77,9 @@ from the program ID, SDK calls and on-chain transactions above).
 | Field | Value |
 |---|---|
 | Public repo | https://github.com/charry99/sentinel — **live, created + pushed Nov 25, 2026 (commit 8579423c, 41 files, branch main)** |
-| Demo video (≤3 min) | *paste URL after upload (owner step)* |
+| Demo video (≤3 min) | https://youtu.be/On6gx6Fl2YM (public, 2:32) |
 | Dashboard | GitHub Pages URL after the repo exists (the `dashboard/` folder), or the repo path `dashboard/index.html` |
-| Live judge market | pm-AMM reference-app URL of the market created for the judging window (see checklist) |
+| Live judge market | https://pm-amm-devnet.vercel.app/market/97756486565713 (SOL above $70, resolves 2026-11-30 12:00 UTC; a fresh one gets created at submission time) |
 | Resolved-market proof | `data/m3-proof.json` + `data/resolution-proof-133405243500474.json` in the repo |
 
 ## Pre-submit checklist (Dec 3–4)
