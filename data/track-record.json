@@ -102,5 +102,31 @@
     "createdAt": "2026-11-13T15:21:16.143Z",
     "status": "RESOLVED",
     "resolution": "{\"outcome\":\"yes\",\"fetchedValue\":68389,\"fetchedAt\":\"2026-11-13T15:35:18.664Z\",\"source\":\"CoinGecko BTC/USD\",\"sourceUrl\":\"https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd\",\"tieRule\":\"Exactly equal to the threshold resolves NO.\",\"proofPath\":\"data/resolution-proof-133405243500474.json\",\"resolveTx\":\"EaV34VDffk8XAqTJBooTf74rmAXqP6GEsD25vxKTGYwVZUfCga6piRhoZHwLth7wW5DasxJmYFkEmh2Y9tRgpVY\",\"resolveTxUrl\":\"https://solscan.io/tx/EaV34VDffk8XAqTJBooTf74rmAXqP6GEsD25vxKTGYwVZUfCga6piRhoZHwLth7wW5DasxJmYFkEmh2Y9tRgpVY?cluster=devnet\",\"accrueTx\":\"5ooyNBVpcZ8ppPecweeEJVrVmCf4G8KXhLBuXrvcgSvknF49gf2Jqqj2YBWso6hwVrnp9bKDM6w7gxWCT3zrFdMB\",\"claimLpResidualsTx\":\"AJC7X786Cmapf2xuym563v8ZH5j82XEtukmepe3UuCN8YamjSv11pMH3XPgrLA5GFuZCKqwWpMBuG1HjFqGCjz9\",\"claimWinningsTx\":\"3ynC4uKkW4As1wvQBR7zcbYP4UHsWKEyqutPZqTKxWQwD973NvfBSr6CtDUfGgEPMo8xM5L36yq1A4FVNn2AUnn\",\"claimWinningsNote\":null,\"solBefore\":0.08788976,\"usdcBefore\":840.1,\"solAfter\":0.0524826,\"usdcAfter\":840.049998,\"spentUsdc\":55,\"recoveredUsdc\":54.949998,\"netUsdc\":-0.050002,\"resolvedAt\":\"2026-11-13T15:35:57.790Z\"}"
+  },
+  {
+    "name": "SOL above $70 at 2026-11-30 12:00 UTC? (CoinGecko)",
+    "criteria": {
+      "asset": "SOL",
+      "direction": "above",
+      "thresholdUsd": 70,
+      "resolveAt": "2026-11-30T12:00:00.000Z",
+      "source": "CoinGecko SOL/USD",
+      "sourceUrl": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd",
+      "tieRule": "Exactly equal to the threshold resolves NO."
+    },
+    "marketId": 97756486565713,
+    "marketPda": "3LC1eCwwFWhL19n3gfBMwVMzkbNGwpCqf7weSVS2zaaF",
+    "marketAppUrl": "https://pm-amm-devnet.vercel.app/market/97756486565713",
+    "explorerAccount": "https://solscan.io/account/3LC1eCwwFWhL19n3gfBMwVMzkbNGwpCqf7weSVS2zaaF?cluster=devnet",
+    "createTx": "2kp37qvmbzMu5d6preE6RKCbaqEb4efgiWXAwfhgiD3c1fyjLVpcbCo3sxnMetSjijVBXQBWgDnANvBHeD7ue18e",
+    "createTxUrl": "https://solscan.io/tx/2kp37qvmbzMu5d6preE6RKCbaqEb4efgiWXAwfhgiD3c1fyjLVpcbCo3sxnMetSjijVBXQBWgDnANvBHeD7ue18e?cluster=devnet",
+    "swapTx": null,
+    "swapTxUrl": null,
+    "yesBought": null,
+    "yesPricePctAfterBuy": 50,
+    "creator": "B6mbz82NKSk6NEr1AFmjrGs46pS1SeTCx3JNDHxQb7b5",
+    "createdAt": "2026-11-28T15:45:13.062Z",
+    "status": "LIVE",
+    "resolution": "Pending — resolves after 2026-11-30T12:00:00.000Z via send.resolveMarket (creator authority, M3)."
   }
 ]
