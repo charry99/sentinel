@@ -128,5 +128,31 @@
     "createdAt": "2026-11-28T15:45:13.062Z",
     "status": "LIVE",
     "resolution": "Pending — resolves after 2026-11-30T12:00:00.000Z via send.resolveMarket (creator authority, M3)."
+  },
+  {
+    "name": "SOL above $60 at 2026-12-06 12:00 UTC? (CoinGecko)",
+    "criteria": {
+      "asset": "SOL",
+      "direction": "above",
+      "thresholdUsd": 60,
+      "resolveAt": "2026-12-06T12:00:00.000Z",
+      "source": "CoinGecko SOL/USD",
+      "sourceUrl": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd",
+      "tieRule": "Exactly equal to the threshold resolves NO."
+    },
+    "marketId": 90914739069140,
+    "marketPda": "7Vy3mboDxXsZsE925twhzZ1kMRwzbPFtoXDae4ZBenko",
+    "marketAppUrl": "https://pm-amm-devnet.vercel.app/market/90914739069140",
+    "explorerAccount": "https://solscan.io/account/7Vy3mboDxXsZsE925twhzZ1kMRwzbPFtoXDae4ZBenko?cluster=devnet",
+    "createTx": "66tnfae8GRGb5WtEJ13wMm8zMEbhdcGML84DvxtL51Ccsw2C3uvqoBvUt9fTFVMrHe9xWBL1hwbK8UKJCabmu9PA",
+    "createTxUrl": "https://solscan.io/tx/66tnfae8GRGb5WtEJ13wMm8zMEbhdcGML84DvxtL51Ccsw2C3uvqoBvUt9fTFVMrHe9xWBL1hwbK8UKJCabmu9PA?cluster=devnet",
+    "swapTx": null,
+    "swapTxUrl": null,
+    "yesBought": null,
+    "yesPricePctAfterBuy": 50,
+    "creator": "B6mbz82NKSk6NEr1AFmjrGs46pS1SeTCx3JNDHxQb7b5",
+    "createdAt": "2026-12-05T10:20:06.285Z",
+    "status": "LIVE",
+    "resolution": "Pending — resolves after 2026-12-06T12:00:00.000Z via send.resolveMarket (creator authority, M3)."
   }
 ]

@@ -1,21 +1,51 @@
 {
-  "generatedAt": "2026-12-05T10:17:04.716Z",
+  "generatedAt": "2026-12-05T10:20:22.568Z",
   "network": "devnet",
   "programId": "GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y",
   "usdcMint": "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ",
   "referenceApp": "https://pm-amm-devnet.vercel.app",
   "stats": {
-    "marketsCreated": 5,
+    "marketsCreated": 6,
     "resolved": 4,
-    "live": 0,
+    "live": 1,
     "endedAwaitingResolution": 1,
-    "decisionsLogged": 15,
-    "decisionsCreated": 2,
-    "decisionsSkipped": 13,
+    "decisionsLogged": 23,
+    "decisionsCreated": 3,
+    "decisionsSkipped": 20,
     "decisionsErrored": 0,
-    "snapshotsLogged": 4
+    "snapshotsLogged": 5
   },
   "markets": [
+    {
+      "name": "SOL above $60 at 2026-12-06 12:00 UTC? (CoinGecko)",
+      "asset": "SOL",
+      "direction": "above",
+      "thresholdUsd": 60,
+      "resolveAt": "2026-12-06T12:00:00.000Z",
+      "source": "CoinGecko SOL/USD",
+      "sourceUrl": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd",
+      "tieRule": "Exactly equal to the threshold resolves NO.",
+      "marketId": 90914739069140,
+      "marketPda": "7Vy3mboDxXsZsE925twhzZ1kMRwzbPFtoXDae4ZBenko",
+      "marketAppUrl": "https://pm-amm-devnet.vercel.app/market/90914739069140",
+      "explorerAccount": "https://solscan.io/account/7Vy3mboDxXsZsE925twhzZ1kMRwzbPFtoXDae4ZBenko?cluster=devnet",
+      "createTxUrl": "https://solscan.io/tx/66tnfae8GRGb5WtEJ13wMm8zMEbhdcGML84DvxtL51Ccsw2C3uvqoBvUt9fTFVMrHe9xWBL1hwbK8UKJCabmu9PA?cluster=devnet",
+      "swapTxUrl": null,
+      "yesBought": null,
+      "yesPricePctAfterBuy": 50,
+      "creator": "B6mbz82NKSk6NEr1AFmjrGs46pS1SeTCx3JNDHxQb7b5",
+      "createdAt": "2026-12-05T10:20:06.285Z",
+      "displayStatus": "LIVE",
+      "resolution": null,
+      "resolutionNote": "Pending — resolves after 2026-12-06T12:00:00.000Z via send.resolveMarket (creator authority, M3).",
+      "snapshots": [
+        {
+          "at": "2026-12-05T10:20:06.285Z",
+          "yesPricePct": 50
+        }
+      ],
+      "latestYesPricePct": 50
+    },
     {
       "name": "SOL above $70 at 2026-11-30 12:00 UTC? (CoinGecko)",
       "asset": "SOL",
@@ -361,6 +391,82 @@
     }
   ],
   "decisions": [
+    {
+      "at": "2026-12-05T10:20:06.285Z",
+      "signalId": "coingecko-solana-2026-12-05T10:20:07.690Z",
+      "source": "CoinGecko",
+      "asset": "SOL",
+      "summary": "SOL $57.19 (-14.57% in 24h)",
+      "outcome": "created",
+      "reason": "SOL $57.19: -14.57% in 24h (≥3%) → Will SOL close above $60 on 2026-12-06T12:00:00.000Z per CoinGecko SOL/USD? Tie (exactly equal) resolves NO. Source: https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd",
+      "marketPda": "7Vy3mboDxXsZsE925twhzZ1kMRwzbPFtoXDae4ZBenko",
+      "marketId": 90914739069140,
+      "createTx": "66tnfae8GRGb5WtEJ13wMm8zMEbhdcGML84DvxtL51Ccsw2C3uvqoBvUt9fTFVMrHe9xWBL1hwbK8UKJCabmu9PA",
+      "question": "SOL above $60 at 2026-12-06 12:00 UTC? (CoinGecko)"
+    },
+    {
+      "at": "2026-12-05T10:20:06.285Z",
+      "signalId": "coingecko-bitcoin-2026-12-05T10:20:07.690Z",
+      "source": "CoinGecko",
+      "asset": "BTC",
+      "summary": "BTC $44,670 (-11.71% in 24h)",
+      "outcome": "skipped",
+      "reason": "worthy (BTC $44,670: -11.71% in 24h (≥3%) + 0.73% from round $45,000) but per-tick cap of 1 new market(s) reached — deferred to a later tick"
+    },
+    {
+      "at": "2026-12-05T10:20:06.285Z",
+      "signalId": "coingecko-ethereum-2026-12-05T10:20:07.690Z",
+      "source": "CoinGecko",
+      "asset": "ETH",
+      "summary": "ETH $1,410.83 (-9.06% in 24h)",
+      "outcome": "skipped",
+      "reason": "worthy (ETH $1,410.83: -9.06% in 24h (≥3%)) but per-tick cap of 1 new market(s) reached — deferred to a later tick"
+    },
+    {
+      "at": "2026-12-05T10:20:06.285Z",
+      "signalId": "rss-cointelegraph-2026-12-05T10:20:09.142Z-0",
+      "source": "RSS: Cointelegraph",
+      "asset": "BTC",
+      "summary": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "outcome": "skipped",
+      "reason": "BTC: no numeric price (context-only signal from RSS: Cointelegraph)"
+    },
+    {
+      "at": "2026-12-05T10:20:06.285Z",
+      "signalId": "rss-cointelegraph-2026-12-05T10:20:09.142Z-1",
+      "source": "RSS: Cointelegraph",
+      "asset": "BTC",
+      "summary": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "outcome": "skipped",
+      "reason": "BTC: no numeric price (context-only signal from RSS: Cointelegraph)"
+    },
+    {
+      "at": "2026-12-05T10:20:06.285Z",
+      "signalId": "rss-cointelegraph-2026-12-05T10:20:09.142Z-5",
+      "source": "RSS: Cointelegraph",
+      "asset": "SOL",
+      "summary": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+      "outcome": "skipped",
+      "reason": "SOL: no numeric price (context-only signal from RSS: Cointelegraph)"
+    },
+    {
+      "at": "2026-12-05T10:20:06.285Z",
+      "signalId": "rss-cointelegraph-2026-12-05T10:20:09.142Z-6",
+      "source": "RSS: Cointelegraph",
+      "asset": "BTC",
+      "summary": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "outcome": "skipped",
+      "reason": "BTC: no numeric price (context-only signal from RSS: Cointelegraph)"
+    },
+    {
+      "at": "2026-12-05T10:20:06.285Z",
+      "signalId": "rss-cointelegraph-2026-12-05T10:20:09.142Z-10",
+      "source": "RSS: Cointelegraph",
+      "asset": "BTC",
+      "summary": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "outcome": "skipped",
+      "reason": "BTC: no numeric price (context-only signal from RSS: Cointelegraph)"
+    },
     {
       "at": "2026-11-28T15:45:13.062Z",
       "signalId": "coingecko-solana-2026-11-28T15:45:14.874Z",
